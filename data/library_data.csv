@@ -1,0 +1,9 @@
+id;title;author;isbn;year;status;borrowedBy;dueDate
+1;The Pragmatic Programmer;Andrew Hunt;978-0201616224;1999;AVAILABLE;;
+2;Clean Code;Robert C. Martin;978-0132350884;2008;BORROWED;Alice Johnson;2026-06-01
+3;1984;George Orwell;978-0451524935;1949;AVAILABLE;;
+4;To Kill a Mockingbird;Harper Lee;978-0061120084;1960;AVAILABLE;;
+5;The Lord of the Rings;J.R.R. Tolkien;978-0544003415;1954;BORROWED;Mehmet Demir;2026-06-20
+6;Design Patterns;Erich Gamma;978-0201633610;1994;AVAILABLE;;
+7;Sapiens;Yuval Noah Harari;978-0062316097;2011;AVAILABLE;;
+8;The Hobbit;J.R.R. Tolkien;978-0547928227;1937;AVAILABLE;;
